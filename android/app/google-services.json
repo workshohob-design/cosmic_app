@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "281707151477",
+    "project_id": "cosmicapp-23570",
+    "storage_bucket": "cosmicapp-23570.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281707151477:android:c56bc04e765242a875b83c",
+        "android_client_info": {
+          "package_name": "com.example.cosmic_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_A0Ccz7spXRkIz7oPiarkuBZqVHCsVw0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
